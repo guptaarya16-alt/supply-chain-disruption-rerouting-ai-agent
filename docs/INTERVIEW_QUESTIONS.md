@@ -2,7 +2,7 @@
 
 Author: Arya Gupta
 
-How to use this guide: practise the answers aloud until you can say them in your own words. Run the demo and the tests before an interview, and open the files mentioned in each answer so you can point at the exact function if someone asks "show me".
+How to use this guide: practise the answers aloud until you can say them in your own words. Run the demo and the tests before an interview, and open the files mentioned in each answer so you can point at the exact function if someone asks "show me". Only claim what is true for you: before the interview, do the hand checks quoted in the answers yourself (see Q38).
 
 ## 1. Elevator pitch (30 seconds)
 
@@ -215,7 +215,7 @@ disruption-agent --approve ask "Send a customer update for order SO-2004."
 
 **Q38. Did you use AI tools to build this project?**
 
-**Answer:** Yes. An AI coding assistant helped scaffold and write parts of the code and the documentation - the commits carry a "Co-authored-by: Copilot" trailer. I reviewed, ran and tested everything, and I can explain and change every module. For example, I checked the SO-2003 numbers by hand: 0.05 + 0.60 + 0.25 = 0.90 USD/kg x 800 kg = 720.00, plus 18 days x 2,500 = 45,000, total 45,720.00 - which is what `test_so_2003_options_in_detail` asserts. I also ran the demo with no approver and confirmed the update is `rejected` and the outbox stays empty, which `test_cli_demo_runs_every_question` also checks.
+**Answer:** Yes, and I am open about it. I built this project with an AI coding assistant, which generated much of the code and documentation from my requirements, and the commits carry a "Co-authored-by: Copilot" trailer. What I own is the understanding and the checking: I read every module, ran the tests and the demo, and verified key results myself. For example, I checked the SO-2003 numbers by hand: 0.05 + 0.60 + 0.25 = 0.90 USD/kg x 800 kg = 720.00, plus 18 days x 2,500 = 45,000, total 45,720.00 - exactly what `test_so_2003_options_in_detail` asserts. I also ran the demo with no approver and confirmed the update is `rejected` and the outbox stays empty, which `test_cli_demo_runs_every_question` also checks. I am happy to change something live, for example add a disruption to `data/disruptions.csv` and show how the list of affected orders changes.
 
 **Q39. What was the hardest part?**
 
