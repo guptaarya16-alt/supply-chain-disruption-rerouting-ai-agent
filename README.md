@@ -162,7 +162,7 @@ src/disruption_agent/
   cli.py       disruption-agent ask / demo
 data/          Synthetic locations, lanes, orders, disruptions and config.json
 tests/         73 pytest tests
-docs/          ARCHITECTURE.md
+docs/          Business problem, architecture, tech stack and interview guide
 ```
 
 ## Testing
@@ -178,8 +178,10 @@ GitHub Actions runs Ruff and the tests on Python 3.11, 3.12 and 3.13.
 
 ## Documentation
 
-See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the design, data model, algorithms, technology
-choices and their trade-offs.
+- [Business problem](docs/BUSINESS_PROBLEM.md) - who has the problem, why it matters and how the agent helps
+- [Architecture](docs/ARCHITECTURE.md) - design, data model, algorithms and key decisions
+- [Tech stack](docs/TECH_STACK.md) - every technology used and why it was chosen
+- [Interview questions](docs/INTERVIEW_QUESTIONS.md) - questions, model answers and coding practice for this project
 
 ## License
 
