@@ -1,0 +1,13 @@
+location_id,name,kind
+SZX-FAC,Shenzhen assembly plant,factory
+YTN-PORT,Port of Yantian,port
+SHA-PORT,Port of Shanghai,port
+PUS-PORT,Port of Busan,port
+HKG-AIR,Hong Kong air cargo terminal,airport
+LAX-PORT,Port of Los Angeles,port
+SEA-PORT,Port of Seattle,port
+ORD-AIR,Chicago air cargo terminal,airport
+DFW-DC,Dallas distribution center,dc
+CHI-DC,Chicago distribution center,dc
+ATL-DC,Atlanta distribution center,dc
+HNL-DC,Honolulu distribution center,dc

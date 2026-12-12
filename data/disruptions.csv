@@ -1,0 +1,6 @@
+disruption_id,kind,location_id,lane_id,start_date,end_date,description
+DSR-01,storm,YTN-PORT,,2026-12-12,2026-12-20,Typhoon closes the Port of Yantian to all vessel traffic
+DSR-02,labor_strike,LAX-PORT,,2026-12-10,2026-12-24,Dock workers' strike halts container handling at the Port of Los Angeles
+DSR-03,storm,,L09,2026-12-13,2026-12-17,Winter storm suspends sailings on the Busan to Seattle lane
+DSR-04,port_closure,PUS-PORT,,2027-01-04,2027-01-06,Planned crane maintenance at the Port of Busan
+DSR-05,labor_strike,SHA-PORT,,2026-12-01,2026-12-05,Short trucker strike at the Port of Shanghai (resolved)
